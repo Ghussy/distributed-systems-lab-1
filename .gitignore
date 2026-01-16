@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+.env
+dist/
+coverage/
+data.db
+data.db-shm
+data.db-wal
